@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="js.js" defer></script>
+    <title>Library</title>
+</head>
+<body>
+    <div class="main-background">
+        <div class="btn">
+            <button class="add-book">Add Book</button>
+
+            <div class="card-container">
+                <div class="cards">
+                    <article id="card">
+                        
+                    </article>
+                </div>
+            </div>
+
+            <section class="modal-container">
+                <section class="modal">
+                    <button class="close">x</button>
+                    <div class="modal-content">
+                        <h2>Add The Book's Info Here</h2>
+                        <form action="" class="modal-form">
+
+                            <div>
+                                <label for="Author">Author</label>
+                                <input type="text" name="Author" id="Author" placeholder="Ahmed Mohsin" class="input-form">
+                            </div>
+
+                            <div>
+                                <label for="title">Title</label>
+                                <input type="text" name="Title" id="title" placeholder="The Hobbit" class="input-form">
+                            </div>
+
+                            <div>
+                                <label for="pages">Number Of Pages</label>
+                                <input type="number" name="Pages" id="pages" placeholder="279" class="input-form">
+                            </div>
+
+                            <div>
+                                <label for="notes">Notes</label>
+                                <input type="text" name="Notes" id="Notes" class="input-form">
+                            </div>
+
+                            <div>
+                                <label for="hasread">have you read the Book yet ?</label>
+                                <label for="hasread">Yes</label>
+                                <input type="checkbox" name="hasread" id="hasread">
+                            </div>
+
+                            <div>
+                                <input class="add-btn" type="submit" value="Add Book">
+                            </div>
+                        </form>
+                    </div>
+                </section>
+            </section>
+
+        </div>
+    </div>
+</body>
+</html>
